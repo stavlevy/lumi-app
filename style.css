@@ -11,7 +11,7 @@ header .wrap,nav,.footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap
 header .wrap{justify-content:space-between;min-height:60px;padding-top:10px;padding-bottom:10px}
 .brand{font-weight:600;color:#1d1d1f;font-size:17px}
 nav{gap:18px;font-size:14px}
-main{padding-top:64px;padding-bottom:72px}
+main.wrap{padding:64px 24px 72px}
 .eyebrow{color:#6e6e73;font-size:17px;font-weight:600;margin:0 0 8px}
 h1{font-size:clamp(40px,8vw,60px);line-height:1.08;letter-spacing:-.035em;margin:0 0 20px;font-weight:700}
 html[lang=he] h1,html[lang=he] h2{letter-spacing:-.01em;line-height:1.25}
@@ -39,5 +39,5 @@ footer{background:#f5f5f7;color:#6e6e73;font-size:13px}
 footer .wrap{padding-top:28px;padding-bottom:28px}
 .footer{justify-content:space-between;margin-bottom:10px}
 footer a{color:#424245}
-@media(max-width:640px){.grid{grid-template-columns:1fr}header .wrap{justify-content:flex-start;gap:4px 20px}nav{width:100%;justify-content:space-between;gap:12px}main{padding-top:40px}.hero{padding-top:16px}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}header .wrap{justify-content:flex-start;gap:4px 20px}nav{width:100%;justify-content:space-between;gap:12px}main.wrap{padding-top:40px}.hero{padding-top:16px}}
 @media(prefers-color-scheme:dark){body{background:#000;color:#f5f5f7}header{background:#161617;border-color:#333}footer,.card,.contact,.button.secondary{background:#1d1d1f}.brand,footer a{color:#f5f5f7}a{color:#2997ff}.lead,.card p{color:#d2d2d7}.eyebrow,.meta,footer{color:#a1a1a6}.button{color:#fff}}
